@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pandat Quiz</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+background:linear-gradient(-45deg,#ff416c,#ff4b2b,#ff6a00,#ff416c);
+background-size:400% 400%;
+animation:bg 10s ease infinite;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+.box{
+background:white;
+padding:40px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+width:500px;
+text-align:center;
+}
+
+h2{
+margin-bottom:25px;
+}
+
+button{
+display:block;
+width:100%;
+margin:10px 0;
+padding:12px;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+background:#333;
+color:white;
+transition:0.3s;
+}
+
+button:hover{
+background:#ff4b2b;
+transform:scale(1.05);
+}
+
+.back{
+background:#888;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="box" id="app"></div>
+
+<script>
+
+const app=document.getElementById("app")
+
+function q1(){
+app.innerHTML=`
+
+<h2>😎 Agar pandat ke pass 3 option ho to konsi age group ki ladki pandat chunega?</h2>
+
+<button onclick="wrong1()">1. Same age group</button>
+<button onclick="wrong1()">2. 1-3 saal choti</button>
+<button onclick="q2()">3. 7-8 saal choti</button>
+
+`
+}
+
+function wrong1(){
+app.innerHTML=`
+
+<h2>🤡 Hatt bhosdike chutiya bana raha!</h2>
+
+<button onclick="q1()">Ab to sach bol de bhosdike</button>
+
+`
+}
+
+function q2(){
+app.innerHTML=`
+
+<h2>🤣 Pandat ki is time kitni girlfriends hai?</h2>
+
+<button onclick="wrong2()">1. One</button>
+<button onclick="wrong2()">2. Two</button>
+<button onclick="q3()">3. Lund nhi batayega sach kisi ko</button>
+
+<button class="back" onclick="q1()">⬅️ Back</button>
+
+`
+}
+
+function wrong2(){
+app.innerHTML=`
+
+<h2>💀 Aji moot mera!</h2>
+
+<button onclick="q2()">Chinaar saale yaha click kar</button>
+
+`
+}
+
+function q3(){
+app.innerHTML=`
+
+<h2>🐷 Jeevan me pandat ko sabse pyaara kya hai?</h2>
+
+<button onclick="wrong3()">1. Girlfriend (Neha + Neha)</button>
+<button onclick="wrong3()">2. Maa baap</button>
+<button onclick="q4()">3. Suar ki tarah Pade rehna</button>
+
+<button class="back" onclick="q2()">⬅️ Back</button>
+
+`
+}
+
+function wrong3(){
+app.innerHTML=`
+
+<h2>😤 Chala jaa bhosdike jhute</h2>
+
+<button onclick="q3()">🔁 Wapas jaa</button>
+
+`
+}
+
+function q4(){
+app.innerHTML=`
+
+<h2>🏢 Pandat office me baith ke kya karta hai?</h2>
+
+<button onclick="ans1()">1. Ladkiya taadta hai</button>
+<button onclick="ans2()">2. Kaam karta hai</button>
+<button onclick="ans3()">3. Bas Kaam ki maa chodhne jaa rha hai</button>
+
+<button class="back" onclick="q3()">⬅️ Back</button>
+
+`
+}
+
+function ans1(){
+app.innerHTML=`
+
+<h2>😂 Haan betichod ka pet nahi bharta</h2>
+
+<button onclick="q4()">🔁 Wapas jaa</button>
+
+`
+}
+
+function ans2(){
+app.innerHTML=`
+
+<h2>🤣 Lund kaam karta hai !!</h2>
+
+<button onclick="q4()">🔁 Wapas jaa</button>
+
+`
+}
+
+function ans3(){
+app.innerHTML=`
+
+<h2>🔥 Sahi jawab!</h2>
+
+<p>😎 Tirchi dhaar se office ke kaam pe moot raha hai ye bhadwa.</p>
+
+<button onclick="q4()">🔁 Dobara dekh</button>
+
+`
+}
+
+q1()
+
+</script>
+
+</body>
+</html>
